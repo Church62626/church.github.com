@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Weekly Fellowship Meeting",
+    "icon": "🙏",
+    "date": "2026-07-12",
+    "time": "6:00 PM",
+    "location": "Church Hall, Lahore",
+    "description": "Join us for a time of worship, prayer, and fellowship as we meet together in the Lord's name."
+  },
+  {
+    "id": 2,
+    "title": "Bible Study Meeting",
+    "icon": "📖",
+    "date": "2026-07-14",
+    "time": "5:30 PM",
+    "location": "Brothers' Home, Karachi",
+    "description": "Weekly gathering to study the Word of God and be nourished by the rich ministry."
+  },
+  {
+    "id": 3,
+    "title": "Prayer Meeting",
+    "icon": "🕊️",
+    "date": "2026-07-16",
+    "time": "7:00 PM",
+    "location": "Sisters' Home, Islamabad",
+    "description": "Corporate prayer meeting to seek the Lord's face and pray for the church and the gospel."
+  },
+  {
+    "id": 4,
+    "title": "Lord's Day Meeting",
+    "icon": "⛪",
+    "date": "2026-07-19",
+    "time": "10:00 AM",
+    "location": "Meeting Hall, Lahore",
+    "description": "The breaking of bread and fellowship around the Lord's table."
+  }
+]

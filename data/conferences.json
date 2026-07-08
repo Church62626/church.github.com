@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Annual National Conference",
+    "icon": "🌍",
+    "date": "2026-10-01",
+    "time": "9:00 AM",
+    "location": "National Conference Hall, Lahore",
+    "description": "The annual gathering of all the churches across Pakistan for fellowship, ministry, and the building up of the Body of Christ."
+  },
+  {
+    "id": 2,
+    "title": "International Bible Conference",
+    "icon": "📖",
+    "date": "2026-11-15",
+    "time": "10:00 AM",
+    "location": "Convention Center, Karachi",
+    "description": "A special conference with speakers from around the world focusing on the central vision of God's economy."
+  }
+]

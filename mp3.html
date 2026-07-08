@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hymns Player - Lord's Recovery Church</title>
+    <link rel="stylesheet" href="css/mp3Player.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="mp3-app">
+        <!-- Sidebar -->
+        <aside class="mp3-sidebar">
+            <div class="sidebar-header">
+                <h1>🎵 Hymns</h1>
+                <p class="sidebar-subtitle">Premium Player</p>
+            </div>
+            
+            <div class="sidebar-search">
+                <input type="text" id="mp3Search" class="mp3-search-input" placeholder="Search hymns by title or number...">
+            </div>
+            
+            <div class="sidebar-stats">
+                <span id="totalCount">0 hymns</span>
+            </div>
+            
+            <div class="sidebar-playlist" id="mp3Playlist">
+                <!-- Playlist items rendered here -->
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="mp3-main">
+            <!-- Top Bar -->
+            <div class="mp3-topbar">
+                <a href="index.html" class="back-btn">← Back to Website</a>
+                <div class="topbar-info">
+                    <span id="nowPlayingInfo">Select a hymn to play</span>
+                </div>
+            </div>
+
+            <!-- Player Area -->
+            <div class="mp3-player-area">
+                <!-- Album Art -->
+                <div class="mp3-artwork" id="mp3Artwork">
+                    <div class="artwork-placeholder">
+                        <span class="artwork-icon">🎵</span>
+                        <span class="artwork-number" id="artworkNumber">--</span>
+                    </div>
+                </div>
+
+                <!-- Track Info -->
+                <div class="mp3-track-info">
+                    <h2 class="mp3-track-title" id="mp3TrackTitle">Select a Hymn</h2>
+                    <p class="mp3-track-source" id="mp3TrackSource">Click a hymn from the playlist</p>
+                </div>
+
+                <!-- Progress Bar -->
+                <div class="mp3-progress-container">
+                    <span class="mp3-time" id="mp3CurrentTime">0:00</span>
+                    <div class="mp3-progress-bar" id="mp3ProgressBar">
+                        <div class="mp3-progress-fill" id="mp3ProgressFill"></div>
+                        <div class="mp3-progress-handle" id="mp3ProgressHandle"></div>
+                    </div>
+                    <span class="mp3-time" id="mp3TotalTime">0:00</span>
+                </div>
+
+                <!-- Controls -->
+                <div class="mp3-controls">
+                    <button class="mp3-btn" id="mp3Shuffle" title="Shuffle">🔀</button>
+                    <button class="mp3-btn" id="mp3Prev" title="Previous">⏮️</button>
+                    <button class="mp3-btn mp3-play-btn" id="mp3Play" title="Play/Pause">
+                        <span id="mp3PlayIcon">▶️</span>
+                    </button>
+                    <button class="mp3-btn" id="mp3Next" title="Next">⏭️</button>
+                    <button class="mp3-btn" id="mp3Repeat" title="Repeat">🔁</button>
+                </div>
+
+                <!-- Extras -->
+                <div class="mp3-extras">
+                    <div class="mp3-volume">
+                        <button class="mp3-btn small" id="mp3VolumeBtn">🔊</button>
+                        <input type="range" class="mp3-volume-slider" id="mp3VolumeSlider" min="0" max="1" step="0.1" value="0.7">
+                    </div>
+                    <div class="mp3-speed">
+                        <button class="mp3-btn small" id="mp3SpeedBtn">1x</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/mp3Player.js"></script>
+</body>
+</html>

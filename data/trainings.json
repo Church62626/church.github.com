@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Truth Training - Book of Romans",
+    "icon": "📚",
+    "date": "2026-08-01",
+    "time": "9:00 AM",
+    "location": "Conference Center, Lahore",
+    "description": "A comprehensive study of the book of Romans, focusing on the righteousness of God and the experience of Christ."
+  },
+  {
+    "id": 2,
+    "title": "Life Training - Experience of Christ",
+    "icon": "🌱",
+    "date": "2026-08-15",
+    "time": "10:00 AM",
+    "location": "Meeting Hall, Karachi",
+    "description": "Training on how to experience Christ in daily life and enjoy Him as everything."
+  },
+  {
+    "id": 3,
+    "title": "Prophesying Training",
+    "icon": "🎙️",
+    "date": "2026-09-05",
+    "time": "9:30 AM",
+    "location": "Church Hall, Islamabad",
+    "description": "Learn how to prophesy for the building up of the church through proper exercise of the spirit."
+  },
+  {
+    "id": 4,
+    "title": "Gospel Outreach Training",
+    "icon": "✝️",
+    "date": "2026-09-20",
+    "time": "8:00 AM",
+    "location": "Training Center, Lahore",
+    "description": "Equipping the saints to preach the gospel effectively in the power of the Holy Spirit."
+  }
+]

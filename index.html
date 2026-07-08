@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Church in Pakistan</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/premiumPlayer.css">
+    <link rel="stylesheet" href="css/aiAssistant.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- Navigation -->
+        <nav class="main-nav" id="mainNav">
+            <div class="nav-container">
+                <div class="logo">
+                    <span class="logo-text">Church in Pakistan</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+                    <li><a href="#meetings" class="nav-link" data-page="meetings">Meetings</a></li>
+                    <li><a href="#trainings" class="nav-link" data-page="trainings">Trainings</a></li>
+                    <li><a href="#conferences" class="nav-link" data-page="conferences">Conferences</a></li>
+                    <li><a href="#bookstore" class="nav-link" data-page="bookstore">Bookstore</a></li>
+                    <li><a href="#hymnal" class="nav-link" data-page="hymnal">Hymnal</a></li>
+                    <li><a href="#login" class="nav-link" data-page="login" id="loginNavLink">Login</a></li>
+                    <li><a href="#" class="nav-link" id="exportUsersLink" style="display: none;">📥 Export</a></li>
+                </ul>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+
+
+        <!-- Main Content Area -->
+        <main class="main-content" id="mainContent">
+            <!-- Login Page (Default - Shows First) -->
+            <section id="login" class="page active">
+                <div class="login-container">
+                    <div class="login-card">
+                        <div class="login-header">
+                            <h1>Church in Pakistan</h1>
+                            <p>Welcome! Please login or sign up to continue</p>
+                        </div>
+                        
+                        <div class="login-tabs">
+                            <button class="login-tab active" id="loginTab" onclick="switchTab('login')">Login</button>
+                            <button class="login-tab" id="signupTab" onclick="switchTab('signup')">Sign Up</button>
+                        </div>
+                        
+                        <!-- Login Form -->
+                        <form id="loginForm" class="login-form">
+                            <div class="form-group">
+                                <label for="loginEmail">Email</label>
+                                <input type="email" id="loginEmail" class="form-input" placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="loginPassword">Password</label>
+                                <input type="password" id="loginPassword" class="form-input" placeholder="Enter your password" required>
+                            </div>
+                            <button type="submit" class="login-btn">Login</button>
+                            <p class="login-error" id="loginError"></p>
+                            <div class="forgot-password">
+                                <a href="#" onclick="showForgotPassword(); return false;">Forgot Password?</a>
+                            </div>
+                        </form>
+                        
+                        <!-- Signup Form -->
+                        <form id="signupForm" class="login-form" style="display: none;">
+                            <div class="form-group">
+                                <label for="signupName">Full Name</label>
+                                <input type="text" id="signupName" class="form-input" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="signupEmail">Email</label>
+                                <input type="email" id="signupEmail" class="form-input" placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="signupPassword">Password</label>
+                                <input type="password" id="signupPassword" class="form-input" placeholder="Create a password" required minlength="6">
+                            </div>
+                            <div class="form-group">
+                                <label for="signupConfirmPassword">Confirm Password</label>
+                                <input type="password" id="signupConfirmPassword" class="form-input" placeholder="Confirm your password" required>
+                            </div>
+                            <button type="submit" class="login-btn">Sign Up</button>
+                            <p class="login-error" id="signupError"></p>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Home Page -->
+            <section id="home" class="page">
+                <div class="hero-section">
+                    <div class="hero-overlay"></div>
+                    <div class="hero-content">
+                        <h1 class="hero-title">Lord's Recovery Church</h1>
+                        <p class="hero-subtitle">Pakistan</p>
+                        <p class="hero-description">Walking in the light of God's recovery, building up the Body of Christ</p>
+                        <div class="hero-cta">
+                            <a href="#meetings" class="btn btn-primary">Join Us</a>
+                            <a href="#hymnal" class="btn btn-secondary">Explore Hymns</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Welcome to Our Community</h2>
+                        <p>Experience the richness of the Lord's recovery in Pakistan</p>
+                    </div>
+
+                    <div class="features-grid">
+                        <div class="glass-card feature-card">
+                            <div class="feature-icon">🎵</div>
+                            <h3>Hymnal & Worship</h3>
+                            <p>Access our complete collection of hymns and spiritual songs in multiple languages</p>
+                            <a href="#hymnal" class="card-link">Explore Hymns →</a>
+                        </div>
+
+                        <div class="glass-card feature-card">
+                            <div class="feature-icon">📅</div>
+                            <h3>Meetings & Gatherings</h3>
+                            <p>Join us for regular meetings, trainings, and conferences across Pakistan</p>
+                            <a href="#meetings" class="card-link">View Schedule →</a>
+                        </div>
+
+                        <div class="glass-card feature-card">
+                            <div class="feature-icon">📚</div>
+                            <h3>Ministry Literature</h3>
+                            <p>Discover books and resources from the ministry of Watchman Nee and Witness Lee</p>
+                            <a href="#bookstore" class="card-link">Browse Books →</a>
+                        </div>
+
+                        <div class="glass-card feature-card">
+                            <div class="feature-icon">✝</div>
+                            <h3>Our Vision</h3>
+                            <p>To spread the gospel and build up the church throughout Pakistan and beyond</p>
+                            <a href="#about" class="card-link">Learn More →</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Meetings Page -->
+            <section id="meetings" class="page">
+                <div class="page-header">
+                    <h1>Local Meetings</h1>
+                    <p>Join us for regular church meetings in your area</p>
+                </div>
+                <div class="container">
+                    <div class="events-grid" id="meetingsGrid">
+                        <!-- Meetings will be populated by JavaScript -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Trainings Page -->
+            <section id="trainings" class="page">
+                <div class="page-header">
+                    <h1>Regional Trainings</h1>
+                    <p>Equip yourself through biblical trainings and conferences</p>
+                </div>
+                <div class="container">
+                    <div class="events-grid" id="trainingsGrid">
+                        <!-- Trainings will be populated by JavaScript -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Conferences Page -->
+            <section id="conferences" class="page">
+                <div class="page-header">
+                    <h1>National Conferences</h1>
+                    <p>Annual gatherings for the entire church community</p>
+                </div>
+                <div class="container">
+                    <div class="events-grid" id="conferencesGrid">
+                        <!-- Conferences will be populated by JavaScript -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bookstore Page -->
+            <section id="bookstore" class="page">
+                <div class="page-header">
+                    <h1>Digital Bookstore</h1>
+                    <p>Ministry literature for spiritual growth</p>
+                </div>
+                <div class="container">
+                    <div class="book-filters">
+                        <button class="filter-btn active" data-category="all">All Books</button>
+                        <button class="filter-btn" data-category="new">New Releases</button>
+                        <button class="filter-btn" data-category="popular">Popular</button>
+                        <button class="filter-btn" data-category="study">Study Materials</button>
+                    </div>
+                    <div class="books-grid" id="booksGrid">
+                        <!-- Books will be populated by JavaScript -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Hymnal Page -->
+            <section id="hymnal" class="page">
+                <div class="page-header">
+                    <h1>Hymnal Viewer</h1>
+                    <p>Search and sing along to hymns and spiritual songs</p>
+                </div>
+                <div class="container">
+                    <div class="hymnal-search">
+                        <input type="text" id="hymnSearch" class="search-input" placeholder="Search hymns by title, lyrics, or number...">
+                        <button class="search-btn">🔍</button>
+                    </div>
+                    <div class="hymnal-container">
+                        <div class="hymn-list" id="hymnList">
+                            <!-- Hymns will be populated by JavaScript -->
+                        </div>
+                        <div class="lyrics-viewer" id="lyricsViewer">
+                            <div class="lyrics-placeholder">
+                                <p>Select a hymn to view lyrics</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Reader Page -->
+            <section id="reader" class="page">
+                <div class="reader-toolbar">
+                    <button class="reader-back" id="readerBack">← Back</button>
+                    <div class="reader-controls">
+                        <button class="reader-btn" id="fontDecrease">A-</button>
+                        <button class="reader-btn" id="fontIncrease">A+</button>
+                        <button class="reader-btn" id="toggleDarkMode">🌙</button>
+                    </div>
+                </div>
+                <div class="reader-content" id="readerContent">
+                    <!-- Book content will be loaded here -->
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h3>Lord's Recovery Church</h3>
+                        <p>Pakistan</p>
+                        <p>Spreading the gospel and building up the church</p>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#meetings">Meetings</a></li>
+                            <li><a href="#trainings">Trainings</a></li>
+                            <li><a href="#conferences">Conferences</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#hymnal">Hymnal</a></li>
+                            <li><a href="#bookstore">Bookstore</a></li>
+                            <li><a href="#reader">Online Reader</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Contact</h4>
+                        <p>📧 info@lordsrecovery.pk</p>
+                        <p>📞 +92-XXX-XXXXXXX</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2024 Lord's Recovery Church - Pakistan. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/services.js"></script>
+    <script src="js/pdfBooksService.js"></script>
+    <script src="js/premiumPlayer.js"></script>
+    <script src="js/aiAssistant.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
